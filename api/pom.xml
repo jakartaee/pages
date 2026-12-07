@@ -98,7 +98,7 @@
         <dependency>
             <groupId>jakarta.el</groupId>
             <artifactId>jakarta.el-api</artifactId>
-            <version>6.1.0-M2</version>
+            <version>6.1.0-M3</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
